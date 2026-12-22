@@ -1,0 +1,21 @@
+quarter,metric,original,corrected,difference,changed
+Q1 2025,gross_million_gbp,159463,159509,46,true
+Q1 2025,alignment_million_gbp,-2261,-2261,0,false
+Q1 2025,gross_ex_alignment_million_gbp,161724,161770,46,true
+Q1 2025,reported_growth_percent,-0.3,-0.4,-0.1,true
+Q2 2025,gross_million_gbp,167750,167749,-1,true
+Q2 2025,alignment_million_gbp,2739,2739,0,false
+Q2 2025,gross_ex_alignment_million_gbp,165011,165010,-1,true
+Q2 2025,reported_growth_percent,2,2,0,false
+Q3 2025,gross_million_gbp,165175,165153,-22,true
+Q3 2025,alignment_million_gbp,989,989,0,false
+Q3 2025,gross_ex_alignment_million_gbp,164186,164164,-22,true
+Q3 2025,reported_growth_percent,-0.5,-0.5,0,false
+Q4 2025,gross_million_gbp,165792,165769,-23,true
+Q4 2025,alignment_million_gbp,-1467,-1467,0,false
+Q4 2025,gross_ex_alignment_million_gbp,167259,167236,-23,true
+Q4 2025,reported_growth_percent,1.9,1.9,0,false
+Q1 2026,gross_million_gbp,169205,169181,-24,true
+Q1 2026,alignment_million_gbp,138,138,0,false
+Q1 2026,gross_ex_alignment_million_gbp,169067,169043,-24,true
+Q1 2026,reported_growth_percent,1.1,1.1,0,false

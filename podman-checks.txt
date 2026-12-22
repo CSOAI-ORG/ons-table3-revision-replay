@@ -1,0 +1,7 @@
+Python 3.12.16
+normal match elapsed_s 0.466
+reverse match elapsed_s 0.441
+changed UNKNOWN_INPUT_DIGEST elapsed_s 0.457
+duplicate DUPLICATE_EDITION elapsed_s 0.493
+missing MISSING_EDITION elapsed_s 0.452
+20 cells; 11 changed; 9 unchanged; expected sha256 0e89a1141c449a9f775e3f6ea4c9c3c83b92bc9a679a420146be8adc44d41dbb
