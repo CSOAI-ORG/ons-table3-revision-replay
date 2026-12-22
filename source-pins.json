@@ -1,0 +1,20 @@
+{
+  "corrected": {
+    "captured_utc": "2026-12-22T14:27:41Z",
+    "extract_sha256": "63a18711d4b4acfd96a0315e2ce83c6605100612913bec7334030d2b6f322d65",
+    "publisher_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/januarytomarch2026",
+    "release_date": "2026-05-14",
+    "revision_notice_display": "2026-05-22 15:25 (ONS display; timezone not inferred)",
+    "source_html_sha256": "c65e95e09eab51165abe43ca7ae55124de669b9c2058c75a5bb09ac94afeeda3",
+    "table": "Table 3"
+  },
+  "original": {
+    "captured_utc": "2026-12-22T14:27:41Z",
+    "extract_sha256": "3b01341747da1fc5963bd3d9648f8d6baa7a29c1a1bfaba2f31b36475a6d0c7c",
+    "publisher_url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpfirstquarterlyestimateuk/januarytomarch2026/previous/v1",
+    "release_date": "2026-05-14",
+    "revision_notice_display": null,
+    "source_html_sha256": "07133294d54adf3d100a25433633bf02edb06f2efb135c163f0233b8ea07b959",
+    "table": "Table 3"
+  }
+}

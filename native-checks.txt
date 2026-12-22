@@ -1,0 +1,6 @@
+normal match elapsed_s 0.193
+reverse match elapsed_s 0.166
+changed UNKNOWN_INPUT_DIGEST elapsed_s 0.164
+duplicate DUPLICATE_EDITION elapsed_s 0.154
+missing MISSING_EDITION elapsed_s 0.167
+20 cells; 11 changed; 9 unchanged; expected sha256 0e89a1141c449a9f775e3f6ea4c9c3c83b92bc9a679a420146be8adc44d41dbb
