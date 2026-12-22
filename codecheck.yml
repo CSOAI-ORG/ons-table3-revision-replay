@@ -1,0 +1,12 @@
+%YAML 1.1
+---
+version: https://codecheck.org.uk/spec/config/2.0/
+manifest:
+  - file: results/table3-diff.csv
+    comment: "Regenerated comparison of 20 historical Table 3 cells."
+paper:
+  title: "Version-aware replay of one ONS GDP revision"
+  authors:
+    - name: Nicholas Templeman
+      ORCID: "0009-0001-3869-1068"
+  reference: https://github.com/CSOAI-ORG/ons-table3-revision-replay/blob/c281258a7111cd9783a9479903ea785a484cfc5f/Research-note.md
